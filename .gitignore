@@ -23,3 +23,8 @@ data/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Database backups
+crime_backup_current.dump
+metabase-dashboard-backup-current.tar.gz
+metabase-dashboard-backup.tar.gz
